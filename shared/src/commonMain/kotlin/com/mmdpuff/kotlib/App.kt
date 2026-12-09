@@ -23,6 +23,8 @@ import kotlib.shared.generated.resources.compose_multiplatform
 @Preview
 fun App() {
     MaterialTheme {
+
+
         var showContent by remember { mutableStateOf(false) }
         Column(
             modifier = Modifier
@@ -33,7 +35,8 @@ fun App() {
         ) {
             Button(onClick = { showContent = !showContent }) {
                 Text("Click me!")
-            }
+}
+            Text("Hello")
             AnimatedVisibility(showContent) {
                 val greeting = remember { Greeting().greet() }
                 Column(

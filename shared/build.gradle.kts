@@ -57,6 +57,10 @@ kotlin {
             implementation(libs.compose.uiTooling)
         }
         commonMain.dependencies {
+            implementation(libs.navigation.compose)
+
+            // Serialization
+            implementation(libs.kotlinx.serialization)
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
             implementation(libs.compose.material3)
